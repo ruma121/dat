@@ -1,0 +1,880 @@
+{
+  "catalog_version": 1,
+  "updated_at": "2026-01-01T00:00:00Z",
+  "categories": [
+    {
+      "id": "viking",
+      "name": "viking",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheCzsDW8u5qk1zMtcpi5mMMkOL00s7tniDWQvDSIuPcnUimiF4yOatw30l7bbEmwtxWRIN5JepwNZWbj0H9izIExW3NfYaWzFJ0DO23bCZF2anV7fnSUX0AK6pQPen8GvEBrqzqsRJbT75fYJGLYEuvNPkdhf4Ac5Yll5aZ9wJCdrIjm08Rwxgi3gxOWoN/s1600/Viking%20Music_%20Fjord%20Epic.png",
+      "order": 1
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdX7T9BtoIg7etPINVzcZFWD8LlMdgjIJxzJLo9qe9n4ARlFNx1kGovcXq61wdobkRe4D4Qgf0umVXMI8CpBai3sB4l68OuBKYkkLtLUsAo-PkgoPkBJUxh8Ljxm206-QB4ULoCmIBnlTvTMu2DjRAWAVhpxZ28D9g-I5-71FhjdUTLQlZlSdFFm7t5spO/s1600/Neon%20Pop%20Music%20Princess.png",
+      "order": 2
+    },
+    {
+      "id": "kpop",
+      "name": "KPOP",
+      "icon_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtXuXULd1gnhr0enZGSmN8qWr7woFhD29bV39b0dqVQoTWW4JuiXbmV_xMeIL0jAb0SqsidROtCeB2APphjSoDmHz4ygfAAr5QD4O0c70sePRVYtzNSslMY3U3NClvkWXDYTNuRVpX2SamGBJVUCRjBbkn0M3twIdGx00MnSaCKZ4ShAxKZQG2l7B_MuBd/s1600/Neon%20K-Pop%20Idol%20Concert%20Poster.png",
+      "order": 3
+    }
+  ],
+  "playlists": [
+    {
+      "id": "trending",
+      "title": "Trending Hits",
+      "cover_url": "https://picsum.photos/seed/trending/400/400",
+      "song_ids": ["s001", "s002", "s003"]
+    },
+    {
+      "id": "chill_vibes",
+      "title": "Late Night Lo-Fi",
+      "cover_url": "https://picsum.photos/seed/chillvibes/400/400",
+      "song_ids": ["s001", "s004"]
+    }
+  ],
+  "songs": [
+      {
+      "id": "s0001",
+      "title": "Blood And Honor",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Blood%20and%20Honor.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Blood%20And%20Honor.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Blood%20And%20Honor.mp3",
+      "duration_seconds": 217,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0002",
+      "title": "By The Fjord",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Fjord%20Oath.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Fjord%20Oath.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Fjord%20Oath.mp3",
+      "duration_seconds": 217,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0003",
+      "title": "Storm over the north sea",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Storm%20Over%20the%20North%20Sea.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Storm%20over%20the%20north%20sea.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Storm%20over%20the%20north%20sea.mp3",
+      "duration_seconds": 223,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0004",
+      "title": "Our Love Was Stronger",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Our%20Love%20Was%20Stronger%20Than%20War.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Our%20Love%20Was%20Stronger%20Than%20War.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Our%20Love%20Was%20Stronger%20Than%20War.mp3",
+      "duration_seconds": 226,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0005",
+      "title": "Together in Valhalla",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Together%20in%20Valhalla.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Together%20in%20Valhalla.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Together%20in%20Valhalla.mp3",
+      "duration_seconds": 232,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0006",
+      "title": "Edge of the World",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Edge%20of%20the%20World.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Edge%20of%20the%20World.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Edge%20of%20the%20World.mp3",
+      "duration_seconds": 198,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0007",
+      "title": "I Carry You Home",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/I%20Carry%20You%20Home.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/I%20Carry%20You%20Home.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/I%20Carry%20You%20Home.mp3",
+      "duration_seconds": 232,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0008",
+      "title": "Raven Gate Rising",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Raven%20Gate%20Rising.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Raven%20Gate%20Rising.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Raven%20Gate%20Rising.mp3",
+      "duration_seconds": 219,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0009",
+      "title": "Rune Stone Love",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Rune%20Stone%20Love.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Rune%20Stone%20Love.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Rune%20Stone%20Love.mp3",
+      "duration_seconds": 250,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0010",
+      "title": "SILVER SKY",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/SILVER%20SKY.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/SILVER%20SKY.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/SILVER%20SKY.mp3",
+      "duration_seconds": 187,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0011",
+      "title": "Without You",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Without%20You.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/without%20you.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/without%20you.mp3",
+      "duration_seconds": 216,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0012",
+      "title": "Runes on Stone",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Runes%20on%20Stone.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Runes%20on%20Stone.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Runes%20on%20Stone.mp3",
+      "duration_seconds": 213,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0013",
+      "title": "Viking Queen",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Viking%20Queen.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Viking%20Queen.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Viking%20Queen.mp3",
+      "duration_seconds": 202,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0014",
+      "title": "My life",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/my%20life.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/My%20life.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/My%20life.mp3",
+      "duration_seconds": 177,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0015",
+      "title": "A Thousand Nights",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/A%20Thousand%20Nights.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/A%20thousand%20nights.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/A%20thousand%20nights.mp3",
+      "duration_seconds": 247,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0016",
+      "title": "Daughter of Thunder",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Daughter%20of%20Thunder.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Daughter%20of%20Thunder.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Daughter%20of%20Thunder.mp3",
+      "duration_seconds": 217,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0017",
+      "title": "Every Dawn Hurts Without You",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Every%20Dawn%20Hurts%20Without%20You.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Every%20Dawn%20Hurts%20Without%20You.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Every%20Dawn%20Hurts%20Without%20You.mp3",
+      "duration_seconds": 232,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0018",
+      "title": "A Thousand Winters",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/A%20Thousand%20Winters.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/A%20Thousand%20Winters.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/A%20Thousand%20Winters.mp3",
+      "duration_seconds": 187,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0019",
+      "title": "Longship of Broken Dreams",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Longship%20of%20Broken%20Dreams.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Longship%20of%20Broken%20Dreams.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Longship%20of%20Broken%20Dreams.mp3",
+      "duration_seconds": 209,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0020",
+      "title": "Lost in the Mist",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Lost%20in%20the%20Mist.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Lost%20in%20the%20Mist.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Lost%20in%20the%20Mist.mp3",
+      "duration_seconds": 209,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0021",
+      "title": "My Son, Come Home",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/My%20Son,%20Come%20Home.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/My%20Son,%20Come%20Home.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/My%20Son,%20Come%20Home.mp3",
+      "duration_seconds": 207,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0022",
+      "title": "Moon Over My Tears",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Moon%20Over%20My%20Tears.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Moon%20Over%20My%20Tears.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Moon%20Over%20My%20Tears.mp3",
+      "duration_seconds": 271,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0023",
+      "title": "Survivor of the North",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Survivor%20of%20the%20North.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Survivor%20of%20the%20North.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Survivor%20of%20the%20North.mp3",
+      "duration_seconds": 257,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0024",
+      "title": "Queen of Endless Twilight",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Queen%20of%20Endless%20Twilight.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Queen%20of%20endless%20twilight.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Queen%20of%20endless%20twilight.mp3",
+      "duration_seconds": 261,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0025",
+      "title": "Valkyrie’s Embrace",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Valkyries%20Embrace.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Valkyries%20Embrace.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Valkyries%20Embrace.mp3",
+      "duration_seconds": 246,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0026",
+      "title": "Tears of the Raven Queen",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Tears%20of%20the%20Raven%20Queen.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Tears%20of%20the%20Raven%20Queen.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Tears%20of%20the%20Raven%20Queen.mp3",
+      "duration_seconds": 236,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0027",
+      "title": "Wind Knows My Sorrow",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Wind%20Knows%20My%20Sorrow.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Wind%20Knows%20My%20Sorrow.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Wind%20Knows%20My%20Sorrow.mp3",
+      "duration_seconds": 238,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0028",
+      "title": "Winter Without You",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Winter%20Without%20You.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Winter%20Without%20You.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Winter%20Without%20You.mp3",
+      "duration_seconds": 187,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0029",
+      "title": "Your love was my shield",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Your%20Love%20Was%20My%20Shield.png",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Your%20love%20was%20my%20shield.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Your%20love%20was%20my%20shield.mp3",
+      "duration_seconds": 219,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-01-05T00:00:00Z"
+    },
+     {
+      "id": "s0030",
+      "title": "Ashes of Asgard",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Ashes%20of%20Asgard.jpg",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Ashes%20of%20Asgard.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Ashes%20of%20Asgard.mp3",
+      "duration_seconds": 218,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-10-26T08:42:00Z"
+    },
+     {
+      "id": "s0031",
+      "title": "Silent love",
+      "artist": "Pop Music",
+      "album": "Pop",
+      "category_id": "pop",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Silent%20Love.jpg",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Silent%20love.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/Silent%20love.mp3",
+      "duration_seconds": 237,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["pop", "edm", "myth"],
+      "lyrics": "",
+      "created_at": "2026-10-26T03:42:00Z"
+    },
+     {
+      "id": "s0032",
+      "title": "You are my kingdom",
+      "artist": "Pop Music",
+      "album": "Pop",
+      "category_id": "pop",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/You%20are%20my%20kingdom.jpg",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/You%20are%20my%20kingdom.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/You%20are%20my%20kingdom.mp3",
+      "duration_seconds": 268,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["pop", "edm", "myth"],
+      "lyrics": "",
+      "created_at": "2026-10-27T03:42:00Z"
+    },
+     {
+      "id": "s0033",
+      "title": "We Go Home",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/We%20Go%20Home.jpg",
+      "audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/We%20go%20home.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://xsqujbntorhvfxcqcgin.supabase.co/storage/v1/object/public/viking/We%20go%20home.mp3",
+      "duration_seconds": 212,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-11-03T03:42:00Z"
+    },
+     {
+      "id": "s0034",
+      "title": "Raven Ravens",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Raven%20Ravens.jpg",
+      "audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Raven%20Ravens.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Raven%20Ravens.mp3",
+      "duration_seconds": 222,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-11-08T00:00:00Z"
+    },
+     {
+      "id": "s0035",
+      "title": "The Raven of Odin",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/The%20Raven%20of%20Odin.jpg",
+      "audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/The%20Raven%20of%20Odin.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/The%20Raven%20of%20Odin.mp3",
+      "duration_seconds": 233,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-11-09T00:00:00Z"
+    },
+     {
+      "id": "s0036",
+      "title": "Raven Crown",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/RAVEN%20CROWN.jpg",
+      "audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Raven%20Crown.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Raven%20Crown.mp3",
+      "duration_seconds": 221,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "I was born where the black pines lean
+
+With my name carved small in the frozen stream
+
+They took my hall, they took my ring
+
+But I kept one ember under my skin
+
+My mother sang through the ash and sleet
+
+(keep walking)
+
+My sisters' hands were the storm in me
+
+(keep walking)
+
+I learned the snow don't ask your shame
+
+It just seals your tears and remembers your face
+
+So I bit down hard
+
+On the iron of loss
+
+I stood in the dark
+
+And I paid that cost
+
+Raven crown, stay on my head
+
+Raven crown, I am not dead
+
+I rose through blood, I rose through rain
+
+I wear my hurt like a hammer chain
+
+Raven crown, hear my vow
+
+Raven crown, I live here now
+
+No broken wall, no winter's bite
+
+Can pull my name from the blade of light
+
+They came with horns at the thawing bay
+
+I counted their ships by the smoke they made
+
+I saw my enemies laugh and boast
+
+While the tide dragged bones to the northern coast
+
+I ran through fire with a split-lip grin
+
+(you can't break me)
+
+Found my father’s sword in the salt and wind
+
+(you can't break me)
+
+Then I turned and I met their fear
+
+Like a wolf with a crown and a wound still clear
+
+I was nine when the crows first circled my door
+
+Now I walk with a grave in my marrow and more
+
+They wanted a doll in a velvet cage
+
+Got a queen with a scar and a blade on stage
+
+I don't beg, I don't fold, I don't bow my neck
+
+I learned hard nights make a harder threat
+
+Every step got weight, every stare got flame
+
+Every chain they threw just fed my name
+
+I took back land with a split-hand oath
+
+Salt in my mouth and smoke in my throat
+
+If you want my throne, bring winter too
+
+I'll make a red road right through you
+
+Hush now, daughters of the storm
+
+Lift me up where the long winds form
+
+I am the wound and I am the shield
+
+I am the field where the dead won't yield
+
+Raven crown, stay on my head
+
+Raven crown, I am not dead
+
+I rose through blood, I rose through rain
+
+I wear my hurt like a hammer chain
+
+Raven crown, hear my vow
+
+Raven crown, I live here now
+
+No broken wall, no winter's bite
+
+Can pull my name from the blade of light
+
+Raven crown
+
+I live here now
+
+Raven crown
+
+I stand, I stand",
+      "created_at": "2026-11-11T00:00:00Z"
+    },
+     {
+      "id": "s0037",
+      "title": "Remember my love",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Remember%20my%20love.jpg",
+      "audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Remember%20my%20love.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/Remember%20my%20love.mp3",
+      "duration_seconds": 187,
+      "is_premium": true,
+      "is_new": true,
+      "is_featured": true,
+      "is_trending": true,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-11-15T03:42:00Z"
+    },
+     {
+      "id": "s0037",
+      "title": "I Crossed Nine Realms for You",
+      "artist": "Viking Music",
+      "album": "Nordic Myths",
+      "category_id": "viking",
+      "cover_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/I%20Crossed%20Nine%20Realms%20for%20You.jpg",
+      "audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/I%20Crossed%20Nine%20Realms%20for%20You.mp3",
+      "source": "tlgrm",
+      "fallback_audio_url": "https://kruddgzvjtpphqpltucd.supabase.co/storage/v1/object/public/viking/I%20Crossed%20Nine%20Realms%20for%20You.mp3",
+      "duration_seconds": 187,
+      "is_premium": false,
+      "is_new": true,
+      "is_featured": false,
+      "is_trending": false,
+      "tags": ["epic", "nordic", "myth"],
+      "lyrics": "",
+      "created_at": "2026-11-27T00:00:00Z"
+    }
+  ]
+}
